@@ -16,9 +16,8 @@ const App = () => {
 
     // ৩. Todo ডিলিট করার ফাংশন
     const deleteTodo = (id) => {
-        todoList.filter(item => item.id !== id)
-        // const updatedList = todoList.filter(item => item.id !== id);
-        // setTodoList(updatedList);
+        const updatedList = todoList.filter(item => item.id !== id)
+        setTodoList(updatedList);
     };
 
     const handleInputChange = (e) => {
